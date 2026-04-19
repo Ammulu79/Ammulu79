@@ -1,86 +1,203 @@
-Hi, I'm Shravani Thatipamula 👋
+# Hi, I'm Shravani Thatipamula 👋
 
-Python Backend Developer | Django | Building Scalable Web Applications
-Hyderabad, India
-shravanithat@gmail.com
-LinkedIn: https://www.linkedin.com/in/shravani-thatipamula-a5b09a2a5
+Python Backend Developer | Django | Business Web Applications  
 
-About Me
+📍 Hyderabad,India  
+📧 Email: shravanithat@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/shravani-thatipamula-a5b09a2a5  
+  
+---
 
-I am a Python & Django Developer with hands-on experience building real-world web applications in a startup environment.
+## About Me
 
-I specialize in backend development, database integration, and deployment support, focusing on developing reliable and scalable systems.
-I enjoy solving real-time problems, optimizing workflows, and continuously improving application performance.
+I am a Python Backend Developer with hands-on experience contributing to real-world business applications in a startup environment.
 
-I am currently looking to grow as a Backend Developer in a product-driven organization where I can contribute and expand my technical expertise.
+I have worked on backend systems including HR Management, CRM Leads Management (ManagerHub) and Sales Management applications using Django framework and SQL databases.
 
-Technical Skills
+I understand backend workflow structure, role-based authentication systems, database models and how business requirements are implemented in web applications.
 
-Programming Languages:
-Python, JavaScript
+I also have practical exposure to deployment environments using Linux server, Gunicorn, Daphne and Nginx.
 
-Framework:
-Django
+I am continuously strengthening my backend development skills and improving my confidence in implementing scalable and structured application logic.
 
-Web Technologies:
-HTML5, CSS3
+I am seeking an opportunity as a Python Backend Developer where I can contribute to real projects and continue growing professionally.
 
-Databases:
-SQLite, PostgreSQL (Basic)
+---
 
-Tools & Environment:
-Git, GitHub, Linux, Gunicorn, Nginx, Docker (Basic)
+## Technical Skills
 
-Concepts:
-OOP, MVT Architecture, Authentication & Authorization, SDLC
+### Backend Development
+- Python
+- Django framework
+- understanding of models, views and project structure
+- role-based authentication workflow
+- backend logic understanding
 
-Professional Experience
+### Databases
+- PostgreSQL
+- MySQL
+- SQLite
+- migrations and database structure understanding
 
-Software Developer / Web Developer
-Startup Environment — Hyderabad
-Jan 2025 – Present
+### Real-time Features
+- WebSockets (basic understanding)
+- ASGI / WSGI concept awareness
 
-- Developed and maintained Django-based business applications
-- Designed backend architecture, models, and workflows
-- Fixed production issues and improved system performance
-- Supported deployment using Gunicorn & Nginx on Linux servers
-- Worked across the complete Software Development Life Cycle (SDLC)
-- Handled database operations and backend logic implementation
+### Deployment Environment
+- Linux server access using SSH
+- Gunicorn (WSGI server)
+- Daphne (ASGI server)
+- Nginx reverse proxy
+- collectstatic workflow
+- virtual environment usage
+- Docker (basic understanding)
+- awareness of Podman container environment in hosting
 
-* Note: Company projects are confidential and cannot be shared publicly.»
+### Web Technologies
+- HTML
+- CSS
+- JavaScript (basic understanding)
 
-Project Experience (Professional – Confidential)
+### Tools
+- Git
+- GitHub
+- GitHub Desktop
 
-🔹 HR Management System
+### Concepts
+- MVT architecture
+- authentication and authorization workflow
+- database structure design
+- backend workflow logic
 
-- Built role-based dashboards for HR, Managers, and Employees
-- Implemented attendance, payroll, leave, and task management workflows
-- Designed secure backend using Django with authentication system
-- Integrated database models for efficient data handling
-- Deployed application on VPS for internal organizational use
+---
 
-🔹 Automated ID Card Generator
+## Professional Experience
 
-- Developed bulk ID card generation system using Excel/CSV uploads
-- Automated data processing and dynamic card creation
-- Created reusable templates for consistent design generation
-- Reduced manual effort through workflow automation
+Python Backend Developer  
+Startup Environment — Present
 
-What I’m Working On
+Worked on backend workflow features for business web applications.
 
-- Improving backend architecture and optimization techniques
-- Learning advanced Django features and API development
-- Exploring Docker-based deployment workflows
-- Strengthening PostgreSQL and production-level scaling concepts
+Experience includes:
 
-Career Objective
+- understanding Django project structure and backend flow
+- working with database models and migrations
+- role-based dashboards (Manager, HR, Employee, BDE)
+- backend workflow for HR, CRM and Sales applications
+- PostgreSQL and MySQL database usage
+- real-time notification workflow understanding using WebSockets
+- deployment exposure using Gunicorn, Daphne and Nginx
+- Git and GitHub usage for version control
+- working with team-based project structure
 
-Focused on growing as a Backend / Python Developer and contributing to scalable,
-high-performance applications in a product-based environment.
+---
 
-Let's Connect
+## Project Experience
 
-- LinkedIn: https://www.linkedin.com/in/shravani-thatipamula-a5b09a2a5
-- Email: shravanithat@gmail.com
+### HR Management System
 
-Open to opportunities in Python / Django Development
+Backend system for managing employee workflow.
+
+Features include:
+
+- Manager, HR and Employee dashboards
+- attendance tracking (login, punch-in, punch-out)
+- leave management workflow
+- payroll calculation logic
+- task assignment workflow
+- file upload workflow
+- holiday management
+- real-time notification workflow using WebSockets
+
+Tech exposure:
+Python, Django, PostgreSQL, WebSockets (basic), HTML, CSS
+
+
+---
+
+### ManagerHub CRM – Leads Management System
+
+CRM-based system for managing business leads and sales workflow.
+
+Features include:
+
+- Manager and BDE dashboards
+- lead tracking workflow
+- follow-up management workflow
+- quotation creation workflow implementation
+- advance payment and installment tracking
+- performance tracking overview
+
+Tech exposure:
+Python, Django, PostgreSQL
+
+
+---
+
+### Sales Management System
+
+Backend workflow system for managing product sales data.
+
+Features include:
+
+- product stock tracking
+- cost and revenue tracking
+- sold vs remaining product overview
+- structured database workflow
+
+Tech exposure:
+Python, MySQL
+
+
+---
+
+### WordPress eCommerce Website
+
+Clothing eCommerce website developed using WordPress and WooCommerce.
+
+Features include:
+
+- Razorpay payment integration (UPI, Card, etc.)
+- order confirmation email workflow
+- product setup and pricing configuration
+- plugin configuration
+
+Tech exposure:
+WordPress, WooCommerce, Razorpay
+
+
+---
+
+### Static Business Websites
+
+Developed responsive websites based on client requirements.
+
+Examples include:
+
+- interior website
+- photo studio website
+- business landing pages
+
+Tech exposure:
+HTML, CSS
+
+---
+
+## Professional Development
+
+Continuously strengthening backend development capabilities through practical project experience.
+
+Focus areas include:
+
+- building REST API understanding using Django framework
+- improving confidence in implementing backend logic
+- strengthening PostgreSQL query and database concepts
+- improving understanding of Docker-based environments
+- developing better understanding of backend architecture and workflow design
+
+---
+
+## Career Objective
+
+To work as a Python Backend Developer where I can continue improving my coding skills and contribute to real-world applications.
+Open to Python Backend Developer opportunities
